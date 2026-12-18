@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.env
+.env.*
+scratch/
+scratch-*
+scratch_*
+*.bak
+*.log
+videos/hero-armey.mov

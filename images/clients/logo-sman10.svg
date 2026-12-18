@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- Pentagon School Shield -->
+  <polygon points="40,4 74,28 61,74 19,74 6,28" fill="#1e3a8a" stroke="#f59e0b" stroke-width="3"/>
+  <circle cx="40" cy="40" r="22" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5"/>
+  <!-- Flame Torch / Book -->
+  <path d="M 32 48 L 40 44 L 48 48 L 48 38 L 40 35 L 32 38 Z" fill="#f59e0b"/>
+  <path d="M 40 24 C 43 28 44 32 40 36 C 36 32 37 28 40 24 Z" fill="#ef4444"/>
+  <text x="40" y="65" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="9" fill="#1e3a8a" text-anchor="middle">SMAN 10</text>
+</svg>

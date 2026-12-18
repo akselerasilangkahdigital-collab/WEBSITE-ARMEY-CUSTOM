@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 110" width="300" height="110">
+  <defs>
+    <linearGradient id="bjbBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066b2"/>
+      <stop offset="100%" stop-color="#004380"/>
+    </linearGradient>
+    <linearGradient id="bjbYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fed100"/>
+      <stop offset="100%" stop-color="#f5a800"/>
+    </linearGradient>
+  </defs>
+  <!-- BJB Diamond Emblem -->
+  <g transform="translate(15, 10)">
+    <!-- Blue Diamond Base -->
+    <path d="M 45 5 L 85 45 L 45 85 L 5 45 Z" fill="url(#bjbBlue)" />
+    <!-- Yellow Wing Shape -->
+    <path d="M 45 18 C 55 18 68 28 72 40 C 65 38 52 38 42 45 C 38 48 35 55 35 60 C 30 52 30 42 35 32 C 38 25 41 18 45 18 Z" fill="url(#bjbYellow)" />
+    <!-- White Dynamic Curve -->
+    <path d="M 45 28 C 50 28 58 35 60 42 C 55 40 45 42 40 48 C 36 53 36 62 38 68 C 32 60 32 45 38 36 C 41 31 43 28 45 28 Z" fill="#ffffff" opacity="0.9" />
+  </g>
+  <!-- Typography "bank bjb" -->
+  <text x="110" y="52" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="28" fill="#004380" letter-spacing="-0.5">bank</text>
+  <text x="110" y="85" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="38" fill="#fed100" letter-spacing="-1">bjb</text>
+  <!-- Tagline kecil -->
+  <text x="168" y="82" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="12" fill="#004380">Tbk</text>
+</svg>

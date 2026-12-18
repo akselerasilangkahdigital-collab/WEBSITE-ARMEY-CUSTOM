@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 70" width="250" height="70">
+  <g transform="translate(10, 10)">
+    <!-- Dumbbell / Shield Graphic -->
+    <rect x="0" y="20" width="10" height="12" rx="3" fill="#dc2626"/>
+    <rect x="10" y="16" width="6" height="20" rx="2" fill="#ef4444"/>
+    <rect x="16" y="23" width="20" height="6" fill="#1e293b"/>
+    <rect x="36" y="16" width="6" height="20" rx="2" fill="#ef4444"/>
+    <rect x="42" y="20" width="10" height="12" rx="3" fill="#dc2626"/>
+  </g>
+  <text x="70" y="33" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="20" fill="#dc2626" font-style="italic">LIFE SPORT</text>
+  <text x="70" y="52" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="13" fill="#1e293b" letter-spacing="3">GYM &amp; FITNESS</text>
+</svg>
